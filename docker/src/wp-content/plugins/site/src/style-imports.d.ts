@@ -1,0 +1,3 @@
+// Lets TypeScript accept style imports, which webpack bundles.
+declare module '*.css';
+declare module '*.scss';
