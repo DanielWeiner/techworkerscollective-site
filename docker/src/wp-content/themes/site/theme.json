@@ -328,7 +328,15 @@
             }
         }
     },
-    "customTemplates": [],
+    "customTemplates": [
+        {
+            "name": "member",
+            "title": "Member",
+            "postTypes": [
+                "member"
+            ]
+        }
+    ],
     "templateParts": [
         {
             "name": "logo",
