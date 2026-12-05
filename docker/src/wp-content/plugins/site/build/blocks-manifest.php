@@ -25,5 +25,27 @@ return array(
 				'default' => '1.5rem'
 			)
 		)
+	),
+	'member' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'site/member',
+		'version' => '0.1.0',
+		'title' => 'Member',
+		'category' => 'theme',
+		'icon' => 'id-alt',
+		'description' => 'A member of the Collective',
+		'example' => array(
+			
+		),
+		'supports' => array(
+			'html' => false
+		),
+		'textdomain' => 'member',
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php',
+		'viewScript' => 'file:./view.js'
 	)
 );
